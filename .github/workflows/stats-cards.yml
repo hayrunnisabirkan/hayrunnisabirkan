@@ -1,0 +1,50 @@
+name: Stats cards
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CARD_STYLE: hide_border=true&border_radius=8&bg_color=1a0b2e&title_color=ff5e9c&text_color=ffffff&icon_color=ff79c6&ring_color=ff79c6
+
+    steps:
+      - name: Check out profile repo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Render stats card
+        uses: readme-tools/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=hayrunnisabirkan&show_icons=true&rank_icon=github&${{ env.CARD_STYLE }}
+          path: cards/stats.svg
+          token: ${{ secrets.STATS_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Render top languages card
+        uses: readme-tools/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=hayrunnisabirkan&layout=compact&langs_count=6&card_width=395&${{ env.CARD_STYLE }}
+          path: cards/top-langs.svg
+          token: ${{ secrets.STATS_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Commit changed cards
+        run: |
+          git add cards
+          if git diff --cached --quiet; then
+            echo "cards unchanged"
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "chore(cards): refresh stats cards"
+          git push
