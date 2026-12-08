@@ -23,7 +23,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
-          options: username=hayrunnisabirkan&show_icons=true&rank_icon=github&${{ env.CARD_STYLE }}
+          options: username=hayrunnisabirkan&show_icons=true&rank_icon=github&include_all_commits=true&${{ env.CARD_STYLE }}
           path: cards/stats.svg
           token: ${{ secrets.STATS_TOKEN }}
           fail_on_error: "true"
