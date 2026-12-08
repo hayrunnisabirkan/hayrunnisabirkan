@@ -88,8 +88,8 @@
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Activities/Party%20Popper.png" width="32" /> GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hayrunnisabirkan&show_icons=true&include_all_commits=false&count_private=true&hide_border=true&border_radius=8&bg_color=1a0b2e&title_color=ff5e9c&icon_color=ff79c6&text_color=ffffff&ring_color=ff79c6" height="190" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hayrunnisabirkan&layout=compact&langs_count=6&hide_border=true&border_radius=8&bg_color=1a0b2e&title_color=ff5e9c&text_color=ffffff" height="190" />
+  <img src="./cards/stats.svg" height="190" />
+  <img src="./cards/top-langs.svg" height="190" />
 </p>
 
 <p align="center">
