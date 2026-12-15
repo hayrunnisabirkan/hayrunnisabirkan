@@ -37,6 +37,13 @@
 
 ---
 
+### 🚀 Featured Projects
+
+- **[VisionFlow-HOI](https://github.com/hayrunnisabirkan/visionflow-hoi)** — Real-time hand–object interaction analysis and workflow compliance monitoring · YOLO11, ByteTrack, MediaPipe, OpenCV, SQLite
+- **EpiGuard** *(researcher · TÜBİTAK 2209-A funded research project)* — Smartwatch-based voice command system for epilepsy seizure management
+
+---
+
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Travel%20and%20places/Star.png" width="32" /> Tech Stack
 
 **Languages**
