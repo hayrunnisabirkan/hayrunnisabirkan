@@ -37,7 +37,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
-          options: username=hayrunnisabirkan&layout=compact&langs_count=6&card_width=395&size_weight=0.5&count_weight=0.5&${{ env.CARD_STYLE }}
+          options: username=hayrunnisabirkan&layout=compact&langs_count=6&card_width=395&size_weight=0.5&count_weight=0.5&hide=html&${{ env.CARD_STYLE }}
           path: cards/top-langs.svg
           token: ${{ secrets.STATS_TOKEN }}
           fail_on_error: "true"
